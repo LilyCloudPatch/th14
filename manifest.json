@@ -2,9 +2,9 @@
   "schema_version": 4,
   "channel": "release",
   "game_id": "th14",
-  "issued_at": "2026-10-19T13:06:40Z",
-  "content_version": "2026.1019.5",
-  "minimum_launcher_version": "0.1.2",
+  "issued_at": "2026-12-07T17:04:04Z",
+  "content_version": "2026.1208.1",
+  "minimum_launcher_version": "0.1.4",
   "database_schema_version": 2,
   "targets": [
     {
@@ -37,6 +37,11 @@
       "sha256": "0b0ab964aef16a4684a051ea5e07df5bc8355b5f625ec57ebdbf64de406ecbc9",
       "byte_length": 2295,
       "path": "files/100b/data/st01a.msg.json"
+    },
+    {
+      "sha256": "10f00400a6e783e3b41acd8fe826fa6524b976398ab9801d0aba0f4c42f80ea4",
+      "byte_length": 11301,
+      "path": "files/100b/spells.json"
     },
     {
       "sha256": "122ad728a690b82bdc49c9e059e18a4317aeee745c3b6abe9e3c163f1bc84747",
@@ -567,11 +572,6 @@
       "sha256": "ecdbdc4584fc7b68d0c1db2922a7c05019c7495020d7db0dd5b18c55e75f13b4",
       "byte_length": 8693,
       "path": "files/100b/data/st07b.msg.json"
-    },
-    {
-      "sha256": "f07b4141ad830ef844cb60d77ddcdf0623028e07016c9325910e8ee9becaf85c",
-      "byte_length": 10975,
-      "path": "files/100b/spells.json"
     },
     {
       "sha256": "f1750c438fca78553f8317a480958a74d30a75195d7ba6450d7395ee57acdc0b",
@@ -1150,43 +1150,71 @@
       "target_id": "th14_100b",
       "resource_path": "data/help_01.png",
       "blob_sha256": "a57c9317e4d54abe101b94626f25e09e60d8510086d895a7b05df785db33fbb9",
-      "source_encoding": "binary"
+      "source_encoding": "binary",
+      "resource_guard": {
+        "original_sha256": "559649ccfa36d4a4c79f23530ce228f5cbd3fdbe37a8ac8eb08191a090d794fb",
+        "original_byte_length": 113871
+      }
     },
     {
       "target_id": "th14_100b",
       "resource_path": "data/help_02.png",
       "blob_sha256": "8d0dd817ce122af2547ff034c0864b84136522b9ddf6eaca44fdcf642e002030",
-      "source_encoding": "binary"
+      "source_encoding": "binary",
+      "resource_guard": {
+        "original_sha256": "0f6937bb6c3c6aa5bb3affc34135aaab31dc17b5c06382f49d8fdef0ce3700f0",
+        "original_byte_length": 299457
+      }
     },
     {
       "target_id": "th14_100b",
       "resource_path": "data/help_03.png",
       "blob_sha256": "ad1d8e8f7e20830b2c9322737791eebd360f25a095cf84be01c1bbb03d708900",
-      "source_encoding": "binary"
+      "source_encoding": "binary",
+      "resource_guard": {
+        "original_sha256": "8fa9579ddcb17d99c46af9a623315acccc5eec909a1fee773619df3d1c76e4c1",
+        "original_byte_length": 184961
+      }
     },
     {
       "target_id": "th14_100b",
       "resource_path": "data/help_04.png",
       "blob_sha256": "d31bfd03cfe08ac327127af83fb69758dc9f50fec6c3c44ae4fe4cedc31ccb87",
-      "source_encoding": "binary"
+      "source_encoding": "binary",
+      "resource_guard": {
+        "original_sha256": "22b376ce572940997708ec10888260d467bc23b1f7296ace8358c0fd1b1248bd",
+        "original_byte_length": 170339
+      }
     },
     {
       "target_id": "th14_100b",
       "resource_path": "data/help_05.png",
       "blob_sha256": "e2fc0ba9ba7993b435b46305d2b085b322dae74bb7d1dfd676c4c4f21409a483",
-      "source_encoding": "binary"
+      "source_encoding": "binary",
+      "resource_guard": {
+        "original_sha256": "c3314b85c7647e08864b3e85592d8c4399fec8fd1f3afcffbc554eee3bbeac4e",
+        "original_byte_length": 187528
+      }
     },
     {
       "target_id": "th14_100b",
       "resource_path": "data/help_06.png",
       "blob_sha256": "032f9b332a00bd297bbb784e497c029f28bfa8af469ea66851a839c17df25c06",
-      "source_encoding": "binary"
+      "source_encoding": "binary",
+      "resource_guard": {
+        "original_sha256": "6ea8553dbdddfe6eccaaa0b001e1e364794547bcbb8e4682b299d7d42e611482",
+        "original_byte_length": 286075
+      }
     },
     {
       "target_id": "th14_100b",
       "resource_path": "data/help_07.png",
       "blob_sha256": "4e688c8b0e63f1d98137aadc227f326d3a4de94b82ce2d42ff622f3c18b037f0",
-      "source_encoding": "binary"
+      "source_encoding": "binary",
+      "resource_guard": {
+        "original_sha256": "b29b302992bd8bd21a60415cc1cf552caafd73e09ed6634b59c78a8dd78d5f53",
+        "original_byte_length": 384882
+      }
     },
     {
       "target_id": "th14_100b",
@@ -2088,7 +2116,7 @@
     {
       "target_id": "th14_100b",
       "resource_path": "lilypatch/th14/spells.json",
-      "blob_sha256": "f07b4141ad830ef844cb60d77ddcdf0623028e07016c9325910e8ee9becaf85c",
+      "blob_sha256": "10f00400a6e783e3b41acd8fe826fa6524b976398ab9801d0aba0f4c42f80ea4",
       "source_encoding": "UTF-8"
     }
   ]
