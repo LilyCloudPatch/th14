@@ -2,8 +2,8 @@
   "schema_version": 4,
   "channel": "release",
   "game_id": "th14",
-  "issued_at": "2026-12-07T17:04:04Z",
-  "content_version": "2026.1208.1",
+  "issued_at": "2026-12-09T01:32:28Z",
+  "content_version": "2026.1209.1",
   "minimum_launcher_version": "0.1.4",
   "database_schema_version": 2,
   "targets": [
@@ -349,11 +349,6 @@
       "path": "files/100b/data/e10.msg.json"
     },
     {
-      "sha256": "9f8cad2132b895b82f90946fb33778f9708d1742aae568fa3dc104aa6c26b7f1",
-      "byte_length": 15937,
-      "path": "files/100b/data/musiccmt.txt.json"
-    },
-    {
       "sha256": "a01c93b4c6cadb8756aabd1709894038b9d8f4690bd3dd2fbcd5126478a2cb78",
       "byte_length": 108916,
       "path": "files/100b/data/title/title01.png"
@@ -377,6 +372,11 @@
       "sha256": "a5907d27ca3c34812e7070abcb7e3e782ad3072b0af561b2b9a70057dd2b9edd",
       "byte_length": 1981,
       "path": "files/100b/data/st01d.msg.json"
+    },
+    {
+      "sha256": "a760bc097ee1fde190759047092e9963f44256354fb2d7a2b6b89da32c560f00",
+      "byte_length": 15937,
+      "path": "files/100b/data/musiccmt.txt.json"
     },
     {
       "sha256": "aa1bdf50428c7ff1a1b8e0bbf79cfe39872d2f0c2efdfacc6494de29ccd9c261",
@@ -1241,7 +1241,7 @@
     {
       "target_id": "th14_100b",
       "resource_path": "data/musiccmt.txt.json",
-      "blob_sha256": "9f8cad2132b895b82f90946fb33778f9708d1742aae568fa3dc104aa6c26b7f1",
+      "blob_sha256": "a760bc097ee1fde190759047092e9963f44256354fb2d7a2b6b89da32c560f00",
       "source_encoding": "UTF-8",
       "resource_guard": {
         "original_sha256": "e369c7b386104b265bf9331d4a88ebb0cddc0699a75381a1a0c3d93e25f8d140",
